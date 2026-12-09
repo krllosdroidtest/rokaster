@@ -64,5 +64,5 @@ dependencies {
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
 
     // Heavy-lifting transcoding & remuxing (MKV, AVI, WMV, FLV, 3GP, HEVC, VP9, AV1, FLAC, ALAC)
-    implementation("com.arthenica:ffmpeg-kit-full:6.0-2")
+    implementation("dev.ffmpegkit-maintained:ffmpeg-kit-full:8.1.7")
 }
