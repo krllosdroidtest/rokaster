@@ -3,15 +3,6 @@ name: Build RoKaster APK
 on:
   workflow_dispatch:
   push:
-    paths:
-      - '**.gradle'
-      - '**.gradle.kts'
-      - 'app/**'
-      - 'gradle/**'
-      - 'build.gradle*'
-      - 'settings.gradle*'
-      - 'gradle.properties'
-      - 'local.properties'
 
 jobs:
   build-apk:
